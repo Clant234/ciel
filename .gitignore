@@ -3,3 +3,4 @@ __pycache__/
 ciel_data/
 *.pdf
 .localized
+*.png
